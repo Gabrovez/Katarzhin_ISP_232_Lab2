@@ -11,12 +11,24 @@ namespace Helloworld
             //string res = num % 2 == 0 ? $"Число {num} чётное" : $"Число {num} нечётное";
             //Console.WriteLine(res);
             //Задание 2
-            Console.Write("Введите пароль: ");
-            string pword = Console.ReadLine();
-            Console.Write("Подтвердите пароль: ");
-            string cpword = Console.ReadLine();
-            Console.WriteLine(pword == cpword ? "Пароль принят" : "Пароль не принят");
-        }
+            //Console.Write("Введите пароль: ");
+            //string pword = Console.ReadLine();
+            //Console.Write("Подтвердите пароль: ");
+            //string cpword = Console.ReadLine();
+            //Console.WriteLine(pword == cpword ? "Пароль принят" : "Пароль не принят");
+            //Задание 3
+            int number = Convert.ToInt32(Console.ReadLine());
+            int fid = number / 1000;
+            int sd = (number / 100) % 10;
+            int td= (number / 10) % 10;
+            int fod = number % 10;
+            if (fid+ fod == sd - td ){
+                Console.WriteLine("ДА");
+            }
+            else{
+                Console.WriteLine("НЕТ");
+            }
 
+        }
     }
 }
