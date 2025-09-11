@@ -17,16 +17,24 @@ namespace Helloworld
             //string cpword = Console.ReadLine();
             //Console.WriteLine(pword == cpword ? "Пароль принят" : "Пароль не принят");
             //Задание 3
-            int number = Convert.ToInt32(Console.ReadLine());
-            int fid = number / 1000;
-            int sd = (number / 100) % 10;
-            int td= (number / 10) % 10;
-            int fod = number % 10;
-            if (fid+ fod == sd - td ){
-                Console.WriteLine("ДА");
+            //int number = Convert.ToInt32(Console.ReadLine());
+            //int fid = number / 1000;
+            //int sd = (number / 100) % 10;
+            //int td= (number / 10) % 10;
+            //int fod = number % 10;
+            //if (fid+ fod == sd - td ){
+            //    Console.WriteLine("ДА");
+            //}
+            //else{
+            //    Console.WriteLine("НЕТ");
+            //}
+            //Задание 4
+            int age = Convert.ToInt32(Console.ReadLine());
+            if (age >= 18){
+                Console.WriteLine("Доступ разрешен");
             }
             else{
-                Console.WriteLine("НЕТ");
+                Console.WriteLine("Доступ запрещен");
             }
 
         }
