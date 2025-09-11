@@ -1,6 +1,4 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
-
-namespace Helloworld
+﻿namespace Helloworld
 {
     class Programm
     {
@@ -60,33 +58,54 @@ namespace Helloworld
             //        Console.WriteLine($"{n1} / {n2} = {n1 / n2}");
             //        break;
             //Задание 7
-            Console.Write("Введите день недели (1-7): ");
-            int dn = Convert.ToInt32(Console.ReadLine());
-            switch (dn){
-                case 1:
-                    Console.WriteLine("Понедельник");
-                    break;
-                case 2:
-                    Console.WriteLine("Вторник");
-                    break;
-                case 3:
-                    Console.WriteLine("Среда");
-                    break;
-                case 4:
-                    Console.WriteLine("Четверг");
-                    break;
-                case 5:
-                    Console.WriteLine("Пятница");
-                    break;
-                case 6:
-                    Console.WriteLine("Суббота");
-                    break;
-                case 7:
-                    Console.WriteLine("Воскресенье");
-                    break;
-                default:
-                    Console.WriteLine("Ошибка: введите от 1 до 7");
-                    break;
+            //Console.Write("Введите день недели (1-7): ");
+            //int dn = Convert.ToInt32(Console.ReadLine());
+            //switch (dn){
+            //    case 1:
+            //        Console.WriteLine("Понедельник");
+            //        break;
+            //    case 2:
+            //        Console.WriteLine("Вторник");
+            //        break;
+            //    case 3:
+            //        Console.WriteLine("Среда");
+            //        break;
+            //    case 4:
+            //        Console.WriteLine("Четверг");
+            //        break;
+            //    case 5:
+            //        Console.WriteLine("Пятница");
+            //        break;
+            //    case 6:
+            //        Console.WriteLine("Суббота");
+            //        break;
+            //    case 7:
+            //        Console.WriteLine("Воскресенье");
+            //        break;
+            //    default:
+            //        Console.WriteLine("Ошибка: введите от 1 до 7");
+            //        break;
+            //Задание 8
+            Console.Write("Введите 1 число: ");
+            double n1 = Convert.ToDouble(Console.ReadLine());
+            Console.Write("Введите 2 число: ");
+            double n2 = Convert.ToDouble(Console.ReadLine());
+            Console.Write("Введите операцию (+, -, *, /): ");
+            string oper = Console.ReadLine();
+            if (oper == "+"){
+                Console.WriteLine($"{n1} + {n2} = {n1 + n2}");
+            }
+            else if (oper == "-"){
+                Console.WriteLine($"{n1} - {n2} = {n1 - n2}");
+            }
+            else if (oper == "*"){
+                Console.WriteLine($"{n1} * {n2} = {n1 * n2}");
+            }
+            else if (oper == "/"){
+                Console.WriteLine($"{n1} / {n2} = {n1 / n2}");
+            }
+            else{
+                Console.WriteLine("Неизвестная операция!");
             }
         }
     }
