@@ -37,11 +37,29 @@ namespace Helloworld
             //    Console.WriteLine("Доступ запрещен");
             //}
             //Задание 5
+            //int n1 = Convert.ToInt32(Console.ReadLine());
+            //int n2 = Convert.ToInt32(Console.ReadLine()); 
+            //int m = n1 < n2 ? n1 : n2;
+            //Console.WriteLine(m);
+            //Задание 6
             int n1 = Convert.ToInt32(Console.ReadLine());
-            int n2 = Convert.ToInt32(Console.ReadLine()); 
-            int m = n1 < n2 ? n1 : n2;
-            Console.WriteLine(m);
-
+            int n2 = Convert.ToInt32(Console.ReadLine());
+            string oper = Console.ReadLine();
+            switch (oper)
+            {
+                case "+":
+                    Console.WriteLine($"{n1} + {n2} = {n1 + n2}");
+                    break;
+                case "-":
+                    Console.WriteLine($"{n1} - {n2} = {n1 - n2}");
+                    break;
+                case "*":
+                    Console.WriteLine($"{n1} * {n2} = {n1 * n2}");
+                    break;
+                case "/":
+                    Console.WriteLine($"{n1} / {n2} = {n1 / n2}");
+                    break;
+            }
         }
     }
 }
