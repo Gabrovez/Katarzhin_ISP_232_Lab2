@@ -42,22 +42,50 @@ namespace Helloworld
             //int m = n1 < n2 ? n1 : n2;
             //Console.WriteLine(m);
             //Задание 6
-            int n1 = Convert.ToInt32(Console.ReadLine());
-            int n2 = Convert.ToInt32(Console.ReadLine());
-            string oper = Console.ReadLine();
-            switch (oper)
-            {
-                case "+":
-                    Console.WriteLine($"{n1} + {n2} = {n1 + n2}");
+            //int n1 = Convert.ToInt32(Console.ReadLine());
+            //int n2 = Convert.ToInt32(Console.ReadLine());
+            //string oper = Console.ReadLine();
+            //switch (oper)
+            //{
+            //    case "+":
+            //        Console.WriteLine($"{n1} + {n2} = {n1 + n2}");
+            //        break;
+            //    case "-":
+            //        Console.WriteLine($"{n1} - {n2} = {n1 - n2}");
+            //        break;
+            //    case "*":
+            //        Console.WriteLine($"{n1} * {n2} = {n1 * n2}");
+            //        break;
+            //    case "/":
+            //        Console.WriteLine($"{n1} / {n2} = {n1 / n2}");
+            //        break;
+            //Задание 7
+            Console.Write("Введите день недели (1-7): ");
+            int dn = Convert.ToInt32(Console.ReadLine());
+            switch (dn){
+                case 1:
+                    Console.WriteLine("Понедельник");
                     break;
-                case "-":
-                    Console.WriteLine($"{n1} - {n2} = {n1 - n2}");
+                case 2:
+                    Console.WriteLine("Вторник");
                     break;
-                case "*":
-                    Console.WriteLine($"{n1} * {n2} = {n1 * n2}");
+                case 3:
+                    Console.WriteLine("Среда");
                     break;
-                case "/":
-                    Console.WriteLine($"{n1} / {n2} = {n1 / n2}");
+                case 4:
+                    Console.WriteLine("Четверг");
+                    break;
+                case 5:
+                    Console.WriteLine("Пятница");
+                    break;
+                case 6:
+                    Console.WriteLine("Суббота");
+                    break;
+                case 7:
+                    Console.WriteLine("Воскресенье");
+                    break;
+                default:
+                    Console.WriteLine("Ошибка: введите от 1 до 7");
                     break;
             }
         }
