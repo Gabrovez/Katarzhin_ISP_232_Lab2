@@ -86,27 +86,42 @@
             //        Console.WriteLine("Ошибка: введите от 1 до 7");
             //        break;
             //Задание 8
-            Console.Write("Введите 1 число: ");
-            double n1 = Convert.ToDouble(Console.ReadLine());
-            Console.Write("Введите 2 число: ");
-            double n2 = Convert.ToDouble(Console.ReadLine());
-            Console.Write("Введите операцию (+, -, *, /): ");
-            string oper = Console.ReadLine();
-            if (oper == "+"){
-                Console.WriteLine($"{n1} + {n2} = {n1 + n2}");
-            }
-            else if (oper == "-"){
-                Console.WriteLine($"{n1} - {n2} = {n1 - n2}");
-            }
-            else if (oper == "*"){
-                Console.WriteLine($"{n1} * {n2} = {n1 * n2}");
-            }
-            else if (oper == "/"){
-                Console.WriteLine($"{n1} / {n2} = {n1 / n2}");
-            }
-            else{
-                Console.WriteLine("Неизвестная операция!");
+            //Console.Write("Введите 1 число: ");
+            //double n1 = Convert.ToDouble(Console.ReadLine());
+            //Console.Write("Введите 2 число: ");
+            //double n2 = Convert.ToDouble(Console.ReadLine());
+            //Console.Write("Введите операцию (+, -, *, /): ");
+            //string oper = Console.ReadLine();
+            //if (oper == "+"){
+            //    Console.WriteLine($"{n1} + {n2} = {n1 + n2}");
+            //}
+            //else if (oper == "-"){
+            //    Console.WriteLine($"{n1} - {n2} = {n1 - n2}");
+            //}
+            //else if (oper == "*"){
+            //    Console.WriteLine($"{n1} * {n2} = {n1 * n2}");
+            //}
+            //else if (oper == "/"){
+            //    Console.WriteLine($"{n1} / {n2} = {n1 / n2}");
+            //}
+            //else{
+            //    Console.WriteLine("Неизвестная операция!");
+            //Задание 9
+            int l = Convert.ToInt32(Console.ReadLine());
+            switch (l){
+                case 1:
+                    Console.WriteLine("Лёгкий");
+                    break;
+               case 2: 
+                    Console.WriteLine("Средний");
+                    break;
+                case 3: 
+                    Console.WriteLine("Сложный");
+                    break;
+                default:
+                    Console.WriteLine("Пока не добавили");
+                    break;
+             }
             }
         }
-    }
 }
