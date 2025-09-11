@@ -29,13 +29,18 @@ namespace Helloworld
             //    Console.WriteLine("НЕТ");
             //}
             //Задание 4
-            int age = Convert.ToInt32(Console.ReadLine());
-            if (age >= 18){
-                Console.WriteLine("Доступ разрешен");
-            }
-            else{
-                Console.WriteLine("Доступ запрещен");
-            }
+            //int age = Convert.ToInt32(Console.ReadLine());
+            //if (age >= 18){
+            //    Console.WriteLine("Доступ разрешен");
+            //}
+            //else{
+            //    Console.WriteLine("Доступ запрещен");
+            //}
+            //Задание 5
+            int n1 = Convert.ToInt32(Console.ReadLine());
+            int n2 = Convert.ToInt32(Console.ReadLine()); 
+            int m = n1 < n2 ? n1 : n2;
+            Console.WriteLine(m);
 
         }
     }
