@@ -2,6 +2,7 @@
 {
     class Programm
     {
+        static int health = 100;  // Объявляем переменную health (здоровье) и задаём базовое значение 100
         static void Main(string[] args)
         {
             //Задание 1
@@ -107,21 +108,30 @@
             //else{
             //    Console.WriteLine("Неизвестная операция!");
             //Задание 9
-            int l = Convert.ToInt32(Console.ReadLine());
-            switch (l){
-                case 1:
-                    Console.WriteLine("Лёгкий");
-                    break;
-               case 2: 
-                    Console.WriteLine("Средний");
-                    break;
-                case 3: 
-                    Console.WriteLine("Сложный");
-                    break;
-                default:
-                    Console.WriteLine("Пока не добавили");
-                    break;
-             }
-            }
+            //int l = Convert.ToInt32(Console.ReadLine());
+            //switch (l){
+            //    case 1:
+            //        Console.WriteLine("Лёгкий");
+            //        break;
+            //   case 2: 
+            //        Console.WriteLine("Средний");
+            //        break;
+            //    case 3: 
+            //        Console.WriteLine("Сложный");
+            //        break;
+            //    default:
+            //        Console.WriteLine("Пока не добавили");
+            //        break;
+            // }
+            //Задание 10
+            Console.WriteLine($"Здоровье персонажа: {health}");// Выводим health на экран
+            TakeDamage(30);// Вызываем метод TakeDamage с параметрон 30
         }
+        static void TakeDamage(int damage)// Метод, наносящий урон персонажу. Принимает один параметр: damage — количество урона
+        {
+            health -= damage; // Уменьшаем здоровье на количество урона
+            Console.WriteLine($"Персонаж получил {damage} урона. Текущее здоровье: {health}.");// Выводим сообщение о получении урона и текущем здоровье
+
+        }
+    }
 }
