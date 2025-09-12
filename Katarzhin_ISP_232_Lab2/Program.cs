@@ -144,17 +144,47 @@
             //    Console.WriteLine("Неизвестный класс");
             //}
             //Задание 12
-            Console.Write("Введите 1 число: ");
-            int n1 = Convert.ToInt32(Console.ReadLine()); 
-            Console.Write("Введите 2 число: ");
-            int n2 = Convert.ToInt32(Console.ReadLine()); 
-            Console.Write("Введите 3 число: ");
-            int n3 = Convert.ToInt32(Console.ReadLine()); 
-            int sum = 0; 
-            if (n1 > 0) sum += n1; 
-            if (n2 > 0) sum += n2; 
-            if (n3 > 0) sum += n3; 
-            Console.WriteLine($"Сумма положительных чисел: {sum}"); 
+            //Console.Write("Введите 1 число: ");
+            //int n1 = Convert.ToInt32(Console.ReadLine()); 
+            //Console.Write("Введите 2 число: ");
+            //int n2 = Convert.ToInt32(Console.ReadLine()); 
+            //Console.Write("Введите 3 число: ");
+            //int n3 = Convert.ToInt32(Console.ReadLine()); 
+            //int sum = 0; 
+            //if (n1 > 0) sum += n1; 
+            //if (n2 > 0) sum += n2; 
+            //if (n3 > 0) sum += n3; 
+            //Console.WriteLine($"Сумма положительных чисел: {sum}"); 
+            //Задание 13
+            Console.WriteLine("Выбери путь: А или Б: ");
+            Console.WriteLine("Путь А: Войти в комнату с огромным драконом.");
+            Console.WriteLine("Путь Б: Пойти по темному коридору.");
+            string way = Console.ReadLine();
+
+            if (way == "А")
+            {
+                Console.WriteLine("Отгодай загадку.");
+                Console.WriteLine("Дракон говорит: Кто не дышит, но живет; хоть не нужно — много пьет; и в\r\nжизни, и в смерти тело как лед.");
+                Console.Write("Ответ? ");
+                string ans = Console.ReadLine().ToLower();
+                if (ans == "рыба") { Console.WriteLine("Дракон открывает вам дверь, вы проходите дальше."); }
+                else { Console.WriteLine("Вас съел дракон.Удачи в следующий раз!"); }
+            }
+            else
+            {
+                Console.WriteLine("Выбери дверь: 1 или 2: ");
+                string door = Console.ReadLine();
+                if (door == "1")
+                {
+                    Console.WriteLine("Вы нашли сокровища Dungeon Master’а.");
+                    Console.WriteLine("Поздравляем с Победой!");
+                }
+                else
+                {
+                    Console.WriteLine("Вы попадаете в комнату с ядовитыми шипами, но осознаёте это слишком поздно.");
+                    Console.WriteLine("Удачи в следующий раз!");
+                }
+            }
         }
     }
 }
