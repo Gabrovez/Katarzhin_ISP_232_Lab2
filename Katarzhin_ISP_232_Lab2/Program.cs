@@ -85,7 +85,7 @@
             //        break;
             //    default:
             //        Console.WriteLine("Ошибка: введите от 1 до 7");
-            //        break;
+            //        break;}
             //Задание 8
             //Console.Write("Введите 1 число: ");
             //double n1 = Convert.ToDouble(Console.ReadLine());
@@ -106,7 +106,7 @@
             //    Console.WriteLine($"{n1} / {n2} = {n1 / n2}");
             //}
             //else{
-            //    Console.WriteLine("Неизвестная операция!");
+            //    Console.WriteLine("Неизвестная операция!");}
             //Задание 9
             //int l = Convert.ToInt32(Console.ReadLine());
             //switch (l){
@@ -132,17 +132,29 @@
             //health -= damage; // Уменьшаем здоровье на количество урона
             //Console.WriteLine($"Персонаж получил {damage} урона. Текущее здоровье: {health}.");// Выводим сообщение о получении урона и текущем здоровье
             //Задание 11
-            Console.Write("Введите класс персонажа: ");
-            string cсlass = Console.ReadLine().ToLower();
-            if (cсlass == "воин" || cсlass == "паладин" || cсlass == "варвар" || cсlass == "разбойник"){
-                Console.WriteLine("Ближний боец");
-            }
-            else if (cсlass == "маг" || cсlass == "охотник" || cсlass == "жрец" || cсlass == "друид"){
-                Console.WriteLine("Дальнобойщик");
-            }
-            else{
-                Console.WriteLine("Неизвестный класс");
-            }
+            //Console.Write("Введите класс персонажа: ");
+            //string cсlass = Console.ReadLine().ToLower();
+            //if (cсlass == "воин" || cсlass == "паладин" || cсlass == "варвар" || cсlass == "разбойник"){
+            //    Console.WriteLine("Ближний боец");
+            //}
+            //else if (cсlass == "маг" || cсlass == "охотник" || cсlass == "жрец" || cсlass == "друид"){
+            //    Console.WriteLine("Дальнобойщик");
+            //}
+            //else{
+            //    Console.WriteLine("Неизвестный класс");
+            //}
+            //Задание 12
+            Console.Write("Введите 1 число: ");
+            int n1 = Convert.ToInt32(Console.ReadLine()); 
+            Console.Write("Введите 2 число: ");
+            int n2 = Convert.ToInt32(Console.ReadLine()); 
+            Console.Write("Введите 3 число: ");
+            int n3 = Convert.ToInt32(Console.ReadLine()); 
+            int sum = 0; 
+            if (n1 > 0) sum += n1; 
+            if (n2 > 0) sum += n2; 
+            if (n3 > 0) sum += n3; 
+            Console.WriteLine($"Сумма положительных чисел: {sum}"); 
         }
     }
 }
