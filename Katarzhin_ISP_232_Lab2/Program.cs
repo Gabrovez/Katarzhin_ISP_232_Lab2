@@ -124,14 +124,25 @@
             //        break;
             // }
             //Задание 10
-            Console.WriteLine($"Здоровье персонажа: {health}");// Выводим health на экран
-            TakeDamage(30);// Вызываем метод TakeDamage с параметрон 30
-        }
-        static void TakeDamage(int damage)// Метод, наносящий урон персонажу. Принимает один параметр: damage — количество урона
-        {
-            health -= damage; // Уменьшаем здоровье на количество урона
-            Console.WriteLine($"Персонаж получил {damage} урона. Текущее здоровье: {health}.");// Выводим сообщение о получении урона и текущем здоровье
-
+            //Console.WriteLine($"Здоровье персонажа: {health}");// Выводим health на экран
+            //TakeDamage(30);// Вызываем метод TakeDamage с параметрон 30
+            //}
+            //static void TakeDamage(int damage)// Метод, наносящий урон персонажу. Принимает один параметр: damage — количество урона
+            //{
+            //health -= damage; // Уменьшаем здоровье на количество урона
+            //Console.WriteLine($"Персонаж получил {damage} урона. Текущее здоровье: {health}.");// Выводим сообщение о получении урона и текущем здоровье
+            //Задание 11
+            Console.Write("Введите класс персонажа: ");
+            string cсlass = Console.ReadLine().ToLower();
+            if (cсlass == "воин" || cсlass == "паладин" || cсlass == "варвар" || cсlass == "разбойник"){
+                Console.WriteLine("Ближний боец");
+            }
+            else if (cсlass == "маг" || cсlass == "охотник" || cсlass == "жрец" || cсlass == "друид"){
+                Console.WriteLine("Дальнобойщик");
+            }
+            else{
+                Console.WriteLine("Неизвестный класс");
+            }
         }
     }
 }
